@@ -1,8 +1,5 @@
 # Swarm Lab: Vagrant + Ansible + Docker Swarm
 
-یه پروژه‌ی Infrastructure as Code که با یک دستور (`vagrant up`) یه کلاستر
-Docker Swarm کامل می‌سازه و یه برنامه با ۳ replica روش اجرا می‌کنه.
-
 ## معماری
 
 | ماشین | IP | نقش |
@@ -22,7 +19,6 @@ Docker Swarm کامل می‌سازه و یه برنامه با ۳ replica رو�
 
 - VirtualBox
 - Vagrant
-- حداقل ۴ گیگابایت RAM آزاد
 
 ## اجرا
 
@@ -34,7 +30,7 @@ vagrant up
 
 ## تست
 
-مرورگر: http://192.168.56.10:8080 (چند بار Refresh کن)
+مرورگر: http://192.168.56.10:8080
 
 ```bash
 vagrant ssh manager1 -c "docker node ls"
@@ -46,8 +42,3 @@ vagrant ssh manager1 -c "docker service ps demo_web"
 ```bash
 vagrant destroy -f
 ```
-
-## نکته‌ی امنیتی
-
-پسوردها (`vagrant`) فقط برای محیط آموزشی هستن. در دنیای واقعی
-از کلید SSH و Ansible Vault استفاده کنید.
