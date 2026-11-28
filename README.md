@@ -23,7 +23,7 @@
 ## اجرا
 
 ```bash
-git clone https://github.com/USERNAME/swarm-lab.git
+git clone https://github.com/Soroush-Seydimoradi/swarm-lab.git
 cd swarm-lab
 vagrant up
 ```
